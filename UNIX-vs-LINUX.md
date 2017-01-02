@@ -13,16 +13,12 @@ Linux is based on Unix in spirit and functionality, but not in code. As an opera
 The design of the Linux kernel was influenced by MINIX, a variant of Unix, but the entire code was written from scratch, not borrowed from it. Unlike Unix, which was used on servers, large mainframes and expensive computers at various institutions, Linux was developed for personal computers, a much simpler type of hardware. However, today it runs on more platforms than any other OS, including servers, embedded systems and mobile phones.  
 It’s important to note that it’s possible for a Unix-like system to obtain UNIX certification. In some contexts, all operating systems derived from or based on Unix are referred to as Unix-likes, regardless of whether they have the UNIX certificate or not. Also, they can be commercial or free (and open-source) operating systems.  
 
-Key Differences
-    Linux is free and open-source, the original Unix is not (but some of its derivatives are);
-
-    Linux is a “clone” of the original Unix, but it doesn’t contain its code;
-
-    Linux is just the kernel, while Unix was/is a complete operating system;
-
-    Linux was developed for personal computers, while Unix was primarily for large workstations and servers. Today, Linux supports more platforms than Unix;
-
-    Linux also supports more filesystem types than Unix.
+###Key Differences  
+Linux is free and open-source, the original Unix is not (but some of its derivatives are)  
+    * Linux is a “clone” of the original Unix, but it doesn’t contain its code  
+    * Linux is just the kernel, while Unix was/is a complete operating system  
+    * Linux was developed for personal computers, while Unix was primarily for large workstations and servers.   Today,    Linux supports more platforms than Unix;  
+    * Linux also supports more filesystem types than Unix.  
   
   
    
