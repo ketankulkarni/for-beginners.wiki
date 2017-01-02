@@ -129,7 +129,18 @@ URL</th>
 <td>{ todoSort: “top” }</td>
 </tr>  
 
-</table>
+</table>  
+
+*note - params & queryParams are always string so to use ID first convert it into number...e.g.parseInt(value,10)  
+
+get route information  
+
+    FlowRouter.getRouteName() gets the name of the route
+    FlowRouter.getParam(paramName) returns the value of a single URL parameter
+    FlowRouter.getQueryParam(paramName) returns the value of a single URL query parameter  
+
+
+  
 
 
 
